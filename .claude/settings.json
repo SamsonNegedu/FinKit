@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {
+    "core@harness": true,
+    "sdlc@harness": true,
+    "stack-nestjs@harness": true,
+    "stack-react@harness": true
+  }
+}

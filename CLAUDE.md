@@ -69,3 +69,7 @@ A page isn't done until it matches its siblings. Open an existing page (e.g. Rec
 - Trips (adding transactions, category guessing): `docs/trips.md`
 - Docker, secrets, production env: `docs/deployment.md`
 - Env vars: `.env.example` (production), `api/.env.example` (local)
+
+## Agent skills
+
+SDLC skills read docs/agents/harness.md.
