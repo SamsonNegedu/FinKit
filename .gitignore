@@ -83,3 +83,8 @@ tilisy*.json
 
 # Playwright MCP scratch output
 .playwright-mcp/
+
+# Claude Code: local settings, issue worktrees and review records stay out of git
+.claude/settings.local.json
+.claude/worktrees/
+.claude/tasks/
